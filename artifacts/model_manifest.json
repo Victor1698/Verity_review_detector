@@ -1,0 +1,23 @@
+{
+  "version": "verity-1-42",
+  "benchmark_models": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "deployment": "Calibrated text-only word-TF-IDF and stylometry hybrid",
+  "dataset_sha256": "ea03422988824bc917b5f7217e3867e27b597c647d5261adfae73cd7a85e1e1a",
+  "model_sha256": "e0ee181deecddeb2d9701dbbbda1f833d73df59535e626d2881bb51f6104f633",
+  "scikit_learn": "1.7.2",
+  "seed": 42,
+  "trained_rows": {
+    "benchmark": 32329,
+    "deployment": 24246,
+    "calibration": 4041,
+    "policy": 4042,
+    "test": 8083
+  },
+  "smoke": false
+}

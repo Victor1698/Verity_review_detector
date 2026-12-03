@@ -1,0 +1,14 @@
+{
+  "groups": 40287,
+  "non_singleton_groups": 98,
+  "reviews_in_non_singleton_groups": 223,
+  "largest_group": 13,
+  "verified_edges": 144,
+  "random_cross_partition_edges": 47,
+  "grouped_cross_partition_edges": 0,
+  "jaccard_threshold": 0.85,
+  "lsh_threshold": 0.75,
+  "permutations": 128,
+  "shingle_width": 5,
+  "limitations": "Candidate retrieval can miss pairs. Connected components can chain."
+}

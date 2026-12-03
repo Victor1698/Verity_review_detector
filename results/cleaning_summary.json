@@ -1,0 +1,29 @@
+{
+  "raw_rows": 40432,
+  "exact_legacy_rows": 40412,
+  "clean_rows": 40412,
+  "same_membership_as_legacy": true,
+  "raw_labels": {
+    "CG": 20216,
+    "OR": 20216
+  },
+  "clean_labels": {
+    "OR": 20215,
+    "CG": 20197
+  },
+  "categories": {
+    "Kindle_Store_5": 4727,
+    "Books_5": 4369,
+    "Pet_Supplies_5": 4251,
+    "Home_and_Kitchen_5": 4055,
+    "Electronics_5": 3988,
+    "Sports_and_Outdoors_5": 3943,
+    "Tools_and_Home_Improvement_5": 3858,
+    "Clothing_Shoes_and_Jewelry_5": 3845,
+    "Toys_and_Games_5": 3791,
+    "Movies_and_TV_5": 3585
+  },
+  "removal_reasons": {
+    "exact_duplicate": 20
+  }
+}

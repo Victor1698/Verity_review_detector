@@ -1,0 +1,19 @@
+{
+  "random": {
+    "both_correct": 7459,
+    "baseline_only": 155,
+    "hybrid_only": 218,
+    "both_wrong": 251,
+    "method": "exact two-sided McNemar (nominal)",
+    "p_value": 0.0012954801552880974,
+    "assumption": "Independent review pairs; detected related reviews weaken this assumption"
+  },
+  "grouped": {
+    "both_correct": 7366,
+    "baseline_only": 172,
+    "hybrid_only": 226,
+    "both_wrong": 310,
+    "method": "paired cluster bootstrap",
+    "p_value": null
+  }
+}

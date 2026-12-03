@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "experiment": "related-source generator transfer",
+  "independent": false,
+  "external_sha256": "0f907dbc725cecb225f28eea2d57246de422852d47f079a4f0ce32e2ab345e71",
+  "publisher_source_sha256": "ea03422988824bc917b5f7217e3867e27b597c647d5261adfae73cd7a85e1e1a",
+  "raw_pairs": 20216,
+  "normalized_source_matches_training": 16173,
+  "normalized_generated_matches_training": 0,
+  "sources_in_training_groups": 16172,
+  "sources_missing_group": 1,
+  "cross_label_overlap": 0,
+  "eligible_pairs": 4043,
+  "limitation": "Source grouping and exact generated-text overlap checked against training. No approximate cross-dataset scan on generated text. GPT-2 source-family IDs are unavailable.",
+  "publisher_dataset_card": "https://huggingface.co/datasets/Flowerly/modern-fake-reviews",
+  "publisher_commit": "a1a77c419a59658f6cf06ea5c27e4f0bdab25229"
+}

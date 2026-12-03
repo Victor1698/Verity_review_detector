@@ -1,0 +1,9 @@
+Code licensing
+
+This local academic delivery incorporates source from the supplied 19A-V2 project.
+This file records that the authors should select terms and confirm rights before
+public redistribution. No new license is asserted over inherited source, datasets,
+third-party dependencies, figures from the original report or academic submissions.
+Third-party dependencies retain their own license terms. See docs/dataset_card.md
+for dataset acquisition and provenance.
+

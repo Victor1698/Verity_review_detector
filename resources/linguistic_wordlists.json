@@ -1,0 +1,14 @@
+{
+  "first_singular": ["i", "me", "my", "mine", "myself"],
+  "first_plural": ["we", "us", "our", "ours", "ourselves"],
+  "second": ["you", "your", "yours", "yourself", "yourselves"],
+  "third": ["he", "she", "they", "it", "him", "her", "them", "his", "hers", "their", "its"],
+  "intensifier": ["very", "really", "extremely", "absolutely", "totally", "highly", "incredibly", "truly", "definitely", "completely", "super", "quite", "especially", "perfectly", "amazingly"],
+  "negation": ["no", "not", "never", "none", "neither", "nor", "nothing"],
+  "modal": ["can", "could", "may", "might", "must", "shall", "should", "will", "would"],
+  "discourse": ["however", "although", "in addition", "on the other hand", "overall", "therefore"],
+  "experiential": ["bought", "received", "used", "tried", "ordered", "returned", "i've had"],
+  "temporal": ["yesterday", "last week", "weeks", "months", "years", "today", "last night"],
+  "promotional": ["highly recommend", "must have", "exceeded expectations", "game changer", "best ever"]
+}
+
